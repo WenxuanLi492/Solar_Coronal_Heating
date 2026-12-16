@@ -1,6 +1,6 @@
 # Multi-Encounter (`E10–E24`) Catalog Ingestion, Array Calibration & Frozen Outcome-Blind Selection Masks (`Gate G5`)
 
-*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-28/29 for Wayfinder Ticket [Ingest E10–E24 Multi-Encounter Catalog, Calibrate Backbones & Freeze Blind Masks on HPC](https://github.com/WenxuanLi492/solar-coronal-heating/issues/11) under [ADR-0002](../../docs/adr/0002-multi-encounter-blind-census-and-hierarchical-verdict.md).*
+*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-28/29 for Wayfinder Ticket [Ingest E10–E24 Multi-Encounter Catalog, Calibrate Backbones & Freeze Blind Masks on HPC](https://github.com/WenxuanLi492/Solar_Coronal_Heating/issues/11) under [ADR-0002](../../docs/adr/0002-multi-encounter-blind-census-and-hierarchical-verdict.md).*
 
 ---
 

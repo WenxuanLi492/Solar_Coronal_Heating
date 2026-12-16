@@ -1,6 +1,6 @@
 # Pilot Data Ingestion & Gate G1–G2 Open-Field Calibration Audit
 
-*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-27 for Wayfinder Ticket [Ingest Pilot Datasets, Install sunkit-magex & Audit Open-Field Instrument Calibrations on HPC](https://github.com/WenxuanLi492/solar-coronal-heating/issues/8).*
+*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-27 for Wayfinder Ticket [Ingest Pilot Datasets, Install sunkit-magex & Audit Open-Field Instrument Calibrations on HPC](https://github.com/WenxuanLi492/Solar_Coronal_Heating/issues/8).*
 
 ---
 

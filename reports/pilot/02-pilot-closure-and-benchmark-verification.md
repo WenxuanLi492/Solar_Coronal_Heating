@@ -1,6 +1,6 @@
 # Pilot Energy-Budget Closure, 1D Flux-Tube Modeling & Gate G3–G4 Benchmark Verification
 
-*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-28 for Wayfinder Ticket [Execute Pilot Energy-Budget Closure, 1D Flux-Tube Model & Benchmark Gate Verification on HPC](https://github.com/WenxuanLi492/solar-coronal-heating/issues/9).*
+*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-28 for Wayfinder Ticket [Execute Pilot Energy-Budget Closure, 1D Flux-Tube Model & Benchmark Gate Verification on HPC](https://github.com/WenxuanLi492/Solar_Coronal_Heating/issues/9).*
 
 ---
 

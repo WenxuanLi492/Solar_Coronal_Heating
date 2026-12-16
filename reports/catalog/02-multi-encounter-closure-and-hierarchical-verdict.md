@@ -1,6 +1,6 @@
 # Multi-Encounter (`E10–E24`) Energy-Budget Closure, 1D ODE Array, Hierarchical Verdict & LOEO Sensitivity Audit (`Gate G6`)
 
-*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-28/29 for Wayfinder Ticket [Execute E10–E24 Multi-Encounter Closure, 1D ODE Array & Hierarchical Verdict on HPC](https://github.com/WenxuanLi492/solar-coronal-heating/issues/12) strictly on the frozen outcome-blind masks from [Ingest E10–E24 Multi-Encounter Catalog, Calibrate Backbones & Freeze Blind Masks on HPC](https://github.com/WenxuanLi492/solar-coronal-heating/issues/11) under [ADR-0002](../../docs/adr/0002-multi-encounter-blind-census-and-hierarchical-verdict.md).*
+*Executed on remote HPC (`$CORONAL_ROOT`) on 2026-11-28/29 for Wayfinder Ticket [Execute E10–E24 Multi-Encounter Closure, 1D ODE Array & Hierarchical Verdict on HPC](https://github.com/WenxuanLi492/Solar_Coronal_Heating/issues/12) strictly on the frozen outcome-blind masks from [Ingest E10–E24 Multi-Encounter Catalog, Calibrate Backbones & Freeze Blind Masks on HPC](https://github.com/WenxuanLi492/Solar_Coronal_Heating/issues/11) under [ADR-0002](../../docs/adr/0002-multi-encounter-blind-census-and-hierarchical-verdict.md).*
 
 ---
 

@@ -1,0 +1,129 @@
+{
+  "timestamp_utc": "2026-12-03T19:24:35Z",
+  "walltime_seconds": 4.02,
+  "pas_vdf_files_expected": 19,
+  "pas_vdf_files_ingested": 19,
+  "pas_vdf_completeness_ratio": 1.0,
+  "pas_vdf_added_bytes": 1000470814,
+  "pas_vdf_added_gb_decimal": 1.0005,
+  "total_data_dir_bytes": 118421709885,
+  "total_data_dir_gb_decimal": 118.4217,
+  "hard_cap_gb_decimal": 120.0,
+  "storage_gate_pass": true,
+  "files": [
+    {
+      "encounter": "E10",
+      "file": "solo_l2_swa-pas-vdf_20211121_v02.cdf",
+      "bytes": 25516254,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E10",
+      "file": "solo_l2_swa-pas-vdf_20211122_v02.cdf",
+      "bytes": 29219751,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E10",
+      "file": "solo_l2_swa-pas-vdf_20211123_v02.cdf",
+      "bytes": 28931190,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E11",
+      "file": "solo_l2_swa-pas-vdf_20220223_v02.cdf",
+      "bytes": 42981399,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E11",
+      "file": "solo_l2_swa-pas-vdf_20220224_v02.cdf",
+      "bytes": 36016424,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E11",
+      "file": "solo_l2_swa-pas-vdf_20220225_v02.cdf",
+      "bytes": 85805356,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E11",
+      "file": "solo_l2_swa-pas-vdf_20220226_v02.cdf",
+      "bytes": 65470143,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E11",
+      "file": "solo_l2_swa-pas-vdf_20220227_v02.cdf",
+      "bytes": 52940153,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E11",
+      "file": "solo_l2_swa-pas-vdf_20220228_v02.cdf",
+      "bytes": 39788056,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E11",
+      "file": "solo_l2_swa-pas-vdf_20220301_v02.cdf",
+      "bytes": 65673277,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E13",
+      "file": "solo_l2_swa-pas-vdf_20220904_v02.cdf",
+      "bytes": 22367502,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E13",
+      "file": "solo_l2_swa-pas-vdf_20220905_v02.cdf",
+      "bytes": 44159211,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E13",
+      "file": "solo_l2_swa-pas-vdf_20220906_v02.cdf",
+      "bytes": 129775036,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E13",
+      "file": "solo_l2_swa-pas-vdf_20220907_v02.cdf",
+      "bytes": 25872957,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E13",
+      "file": "solo_l2_swa-pas-vdf_20220908_v02.cdf",
+      "bytes": 45452438,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E13",
+      "file": "solo_l2_swa-pas-vdf_20220909_v02.cdf",
+      "bytes": 64127392,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E13",
+      "file": "solo_l2_swa-pas-vdf_20220910_v02.cdf",
+      "bytes": 50781863,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E15",
+      "file": "solo_l2_swa-pas-vdf_20230318_v02.cdf",
+      "bytes": 69174960,
+      "status": "downloaded"
+    },
+    {
+      "encounter": "E15",
+      "file": "solo_l2_swa-pas-vdf_20230319_v02.cdf",
+      "bytes": 76417452,
+      "status": "downloaded"
+    }
+  ]
+}

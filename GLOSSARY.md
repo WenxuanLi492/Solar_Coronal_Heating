@@ -42,6 +42,14 @@ _Avoid_: Source heating, footpoint driving
 The physical conversion of propagating electromagnetic, wave, or current-sheet free energy into irreversible non-adiabatic plasma heating and bulk wind work along a magnetic flux tube (**AC Heating** turbulent/kinetic damping vs. **DC Heating** local reconnection-exhaust thermalization).
 _Avoid_: Local heating, downstream damping
 
+**Ion Cyclotron Resonant Heating**:
+Net transfer of wave energy to ion thermal motion through resonance between the wave frequency experienced by an ion and its gyrofrequency or a harmonic. The resonant ions depend on the wave dispersion and their velocity parallel to the magnetic field.
+_Avoid_: Cyclotron wave occurrence, perpendicular temperature anisotropy
+
+**Stochastic Heating**:
+Perpendicular ion heating by low-frequency fluctuations at scales comparable to the ion gyroradius. Sufficiently strong fluctuations disrupt the approximate conservation of the ion magnetic moment and allow diffusion in perpendicular energy.
+_Avoid_: **Spontaneous Stochasticity**, intermittency alone
+
 **Helicity Barrier**:
 A kinetic cascade bottleneck in low-beta, strongly imbalanced Alfvénic turbulence (`β_i ≲ 0.5`, `|σ_c| ≳ 0.4`) that suppresses energy transfer to electron scales and diverts fluctuation power into ion-cyclotron resonance and perpendicular proton **Coronal Dissipation**.
 _Avoid_: Turbulence cutoff, cyclotron barrier
@@ -64,6 +72,36 @@ _Avoid_: Radial Bernoulli check, wind flux balance
 An observable, quantitative physical signature whose predicted value or scaling differs cleanly between **AC Heating** and **DC Heating** (or against a specified null hypothesis), allowing observational falsification.
 _Avoid_: Heating proxy, mechanism indicator
 
+**Velocity-Space Heating Distribution**:
+The signed contribution of each velocity range to the rate of change of proton random kinetic energy due to a specified physical process. For perpendicular heating, its integral over all velocities gives the net perpendicular energy gain per unit volume and time.
+_Avoid_: Proton velocity distribution, energy spectrum, diffusion coefficient alone
+
+**Identifiability**:
+Under stated assumptions, a physical quantity is structurally identifiable if all admissible solutions that produce the same exact observations give it the same value. Practical identifiability concerns how tightly the actual measurements constrain that value given sampling, noise and uncertainty in the assumptions.
+_Avoid_: Uniqueness of a regularized fit, goodness of fit
+
 **Corotation Dwell**:
 A near-perihelion orbital interval where a spacecraft's heliographic angular velocity nearly matches solar rotation, sweeping slowly across an **Open-Field Coronal Hole** so spatial **Basal Seeding** structures (such as supergranulation funnels) are resolved without rapid orbital aliasing.
 _Avoid_: Slow longitude scan, hover pass
+
+## Geometric & Topological Concepts
+
+**Spontaneous Stochasticity**:
+The breakdown of classical magnetic flux-freezing in rough turbulent vector fields (`h ≤ 1/3`) where magnetic field lines split non-uniquely and reconnect independent of vanishing resistivity, unifying inertial-range MHD cascade dynamics with fast **DC Heating** reconnection.
+_Avoid_: Anomalous resistivity, resistive diffusion
+
+**Multifractal Singularity Spectrum**:
+The scale-localized distribution of local Hölder regularity exponents (`D(h)`) of perpendicular magnetic fluctuations, quantifying field-line smoothness across the Onsager (`h = 1/3`) and Lipschitz (`h = 1`) thresholds alongside intermittent current-sheet filling fractions.
+_Avoid_: Power-spectrum slope, simple kurtosis
+
+**Phase-Space Persistent Homology**:
+The multi-scale topological invariant spectrum (superlevel Betti numbers and birth–death persistence bars) of a three-dimensional ion velocity distribution function, distinguishing single-connected **AC Heating** pitch-angle diffusion bridges from detached multi-component **DC Heating** reconnection beams or cavities.
+_Avoid_: Moment anisotropy, Gaussian peak counting
+
+**Wasserstein Kinetic Free-Energy Distance**:
+The metric optimal-transport distance (`W_2`) in three-dimensional velocity space between an observed ion velocity distribution and a reference Maxwellian or bi-Maxwellian equilibrium, measuring non-thermal phase-space deformation in units of thermal speed.
+_Avoid_: L2 residual, chi-square misfit
+
+**Cyclotron-Resonant Diffusion Shell**:
+A curved constant-phase-space-density locus in proton velocity space centered near the outward Alfvén wave phase frame rather than the bulk plasma frame, produced by elastic wave-frame pitch-angle scattering across the **Helicity Barrier**.
+_Avoid_: Isotropic halo, parallel beam tail

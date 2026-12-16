@@ -1,6 +1,10 @@
 # Private local environment configs & scratch archives (never commit)
 .local/
 .scratch/
+.env
+.env.*
+*.pem
+*.key
 
 # OS & editor junk
 .DS_Store
