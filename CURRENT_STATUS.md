@@ -1,6 +1,8 @@
 # Solar Coronal Heating | Research handoff
 
-Updated 2026-12-16 · Shared branch `main` · Last scientific update 2026-12-12
+Updated 2026-12-17 · Shared branch `main` · Last scientific update 2026-12-12
+
+For a new Mac mini checkout, use the [setup commands](docs/NEW_DEVICE_SETUP.md#first-use) under `Open_Problem_Space_Physics`. Existing checkouts and SCC paths stay unchanged.
 
 **The current question is whether the observations can distinguish ion cyclotron resonant heating from stochastic heating.** The E10–E24 survey found mixed support for the two-stage hypothesis. The E10/E11 follow-up leaves the direction of proton transport in velocity space unresolved. The next step is a research decision.
 

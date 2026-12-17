@@ -6,12 +6,12 @@ Both Macs use the same GitHub repository and private SCC workspace. Keep one act
 
 Use Git, GitHub CLI (`gh`), OpenSSH and Bash. Run `gh auth status` and verify the intended account. If needed, sign in personally with `gh auth login --web` and run `gh auth setup-git` for Git over HTTPS. Before the first commit, check the author and use the account's GitHub noreply email.
 
-If the destination is new, run the following in Terminal.
+For a first checkout on the Mac mini, group the project with other open space physics problems. Run these commands in Terminal.
 
 ```bash
-mkdir -p "$HOME/Projects"
-git clone https://github.com/WenxuanLi492/Solar_Coronal_Heating.git "$HOME/Projects/Solar_Coronal_Heating"
-cd "$HOME/Projects/Solar_Coronal_Heating"
+mkdir -p "$HOME/Projects/Open_Problem_Space_Physics"
+git clone https://github.com/WenxuanLi492/Solar_Coronal_Heating.git "$HOME/Projects/Open_Problem_Space_Physics/Solar_Coronal_Heating"
+cd "$HOME/Projects/Open_Problem_Space_Physics/Solar_Coronal_Heating"
 ```
 
 If a checkout already exists, open its root in Codex and follow the resume steps below. Keep the current folder name on any existing Mac. If the URL predates the rename, confirm the owner and repository identity before changing it with `git remote set-url origin https://github.com/WenxuanLi492/Solar_Coronal_Heating.git`.
@@ -52,4 +52,4 @@ Configure [SCC access](SCC_ACCESS.md) separately on this Mac. No local science e
 
 ## Prompt for Codex
 
-> 请按 AGENTS.md 和 docs/NEW_DEVICE_SETUP.md 接手 Solar_Coronal_Heating。先安全同步并确认分支，读交接文档、相关研究记录和 GitHub Issues，检查 SCC 已有数据、结果、脚本版本和队列。用中文汇报已完成的工作、证据局限和下一步待定问题。只做交接，不提交作业，不启动新实验。需要登录时由我本人操作。
+> 请接手 https://github.com/WenxuanLi492/Solar_Coronal_Heating 。如果是 Mac mini 首次克隆，请放到 `~/Projects/Open_Problem_Space_Physics/Solar_Coronal_Heating`。已有副本就从原目录继续。按 AGENTS.md 和 docs/NEW_DEVICE_SETUP.md 安全同步并确认分支，读交接文档、相关研究记录和 GitHub Issues，检查 SCC 已有数据、结果、脚本版本和队列。用中文汇报已完成的工作、证据局限和下一步待定问题。只做交接，不提交作业，不启动新实验。需要登录时由我本人操作。
